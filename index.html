@@ -159,7 +159,7 @@ footer .ds{background:#fff;padding:6px 10px;border-radius:4px}
   <div class="in"><div class="col">
     <div class="k">Proposal · @tommillereyewear</div>
     <h1 class="h">The frame<br>people <em>remember</em></h1>
-    <div class="meta"><div><b>30 + 50</b><span>Posts + ad videos</span></div><div><b>24/7</b><span>Customer replies</span></div><div><b>300+</b><span>Creators</span></div></div>
+    <div class="meta"><div><b>30 + 50</b><span>SMM content + ad videos</span></div><div><b>24/7</b><span>Customer replies</span></div><div><b>300+</b><span>Creators</span></div></div>
   </div></div>
 </section>
 
@@ -219,7 +219,7 @@ footer .ds{background:#fff;padding:6px 10px;border-radius:4px}
 </div></section>
 
 <section class="cream" id="content" data-ch="Content"><div class="col">
-  <div class="rv"><div class="k">The feed</div>
+  <div class="rv"><div class="k">Social media management · 30 content</div>
   <h2 class="h">Mostly<br><em>reels</em></h2>
   <p class="sub">Video gets far more reach on Instagram than images, so 5 out of every 6 posts are reels. Statics and carousels carry offers, launches and product details.</p></div>
   <div class="phone rv">
@@ -315,7 +315,7 @@ footer .ds{background:#fff;padding:6px 10px;border-radius:4px}
 
 <section class="cream" id="pricing" data-ch="Investment"><div class="col">
   <div class="rv"><div class="k">Investment</div>
-  <h2 class="h">One plan.<br><em>Content + ads.</em></h2></div>
+  <h2 class="h">One plan.<br><em>SMM + ads.</em></h2></div>
   <div class="price" id="pr"></div>
   <div class="acc">
     <details><summary>Not included</summary><ul>
@@ -353,9 +353,9 @@ const gv=[...g.querySelectorAll('video')];
 new IntersectionObserver(es=>es.forEach(e=>gv.forEach(v=>{if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})}else v.pause()})),{threshold:.2}).observe(g);
 
 const pr=document.getElementById('pr');
-const F=["30 posts a month: 25 reels + 5 statics / carousels","50 performance ad videos a month, in 3 sizes","3 shoot days a month with 2 models","Daily stories","End-to-end Instagram management and handling","AI-based replies to customers, 24/7","All set-ups: business account, shopping tags, links, codes, highlights","Mood board + content calendar every month","Editing, grading, sound and captions","Monthly KPI report + review call","Organic sales plan, updated monthly","Influencer strategy, coordination and contracts through HypePanda"];
-pr.innerHTML=`<div class="lbl">Content + performance · 80 videos</div><div class="amt">₹1,75,000</div><div class="gst">+ GST / month · ₹2,06,500 including GST</div>
- <div class="hi"><div><b>30</b><span>Posts</span></div><div><b>50</b><span>Ad videos</span></div><div><b>3</b><span>Shoot days</span></div></div>
+const F=["Social media management: 30 content a month (25 reels + 5 statics / carousels)","50 performance ad videos a month, in 3 sizes","3 shoot days a month with 2 models","Daily stories","End-to-end Instagram management and handling","AI-based replies to customers, 24/7","All set-ups: business account, shopping tags, links, codes, highlights","Mood board + content calendar every month","Editing, grading, sound and captions","Monthly KPI report + review call","Organic sales plan, updated monthly","Influencer strategy, coordination and contracts through HypePanda"];
+pr.innerHTML=`<div class="lbl">Social media management + performance ads</div><div class="amt">₹1,75,000</div><div class="gst">+ GST / month · ₹2,06,500 including GST</div>
+ <div class="hi"><div><b>30</b><span>SMM content</span></div><div><b>50</b><span>Ad videos</span></div><div><b>3</b><span>Shoot days</span></div></div>
  <ul>${F.map(f=>`<li>${f}</li>`).join('')}</ul>`;
 
 const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{threshold:.12});
